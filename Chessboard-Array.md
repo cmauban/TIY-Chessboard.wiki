@@ -1,6 +1,12 @@
 - How is that example a Model of a chessboard?
+   - it created a chess board as two dimensional array of strings. Each line in the chess board is an array.
 - What are the representations of the pieces?
+   - each piece is an item in the array as a one character string.
 - What attributes of the pieces are represented?
+   - value the each item???
 - What attributes of the board are represented?
+   - the array and number of items in each subarray???
 - How are moves recorded on the board?
+   - moves are recorded by creating an assigning the new location [4,4] to the old location [6,4], then assigning the old location [6,4] to an empty string.
 - What should happen when a piece is captured?
+   - when a piece is captured, the location will stay the same because the piece captured will go away and become an empty string, but then the other piece takes it's place on the board.
