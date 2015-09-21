@@ -5,7 +5,7 @@
 - What attributes of the pieces are represented?
    - value the each item???
 - What attributes of the board are represented?
-   - the array and number of items in each subarray???
+   - the array and number of items in each subarray??? there are 8 arrays in the one big array. each array is a value of the big array.
 - How are moves recorded on the board?
    - moves are recorded by creating an assigning the new location [4,4] to the old location [6,4], then assigning the old location [6,4] to an empty string.
 - What should happen when a piece is captured?
