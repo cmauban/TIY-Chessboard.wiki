@@ -1,3 +1,4 @@
-- I can move a piece on the board so that I can play the game.
-- I can record a move on the board so that it saves the move.
-- I can capture a piece on the board so that I can remove the piece and take its place.
+- I can click on a piece on the board, so I can select that piece.
+- I can select a piece on the board, so that I can move that piece.
+- I can record a move on the board, so that it saves the move before player 2 starts.
+- I can remove a piece and take its place, so I can capture a piece on the board.
